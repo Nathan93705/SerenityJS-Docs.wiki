@@ -23,7 +23,7 @@ Plugins allows modification to the Serenity software while providing a full api 
 		"typescript": "^5.4.2"
 	},
 	"dependencies": {
-		"@serenityjs/serenity": "file:../../packages/serenity"
+		"@serenityjs/plugins": "^0.2.1"
 	}
 }
 ```
