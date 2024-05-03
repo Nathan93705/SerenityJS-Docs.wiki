@@ -1,5 +1,5 @@
 ## Canceling Events
-Some events are cancelable.
+Not all events are cancelable.
 
 If you return `false` on the event, It will be canceled.
 ```ts
