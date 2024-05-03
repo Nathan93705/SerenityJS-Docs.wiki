@@ -9,6 +9,8 @@ for (const world of serenity.worlds.getAll()) {
 }
 ```
 
+--- 
+
 ## Broadcasting message (with `TextPacket`)
 ```ts
 import { ChatTypes, Text } from '@serenityjs/bedrock-protocol';
