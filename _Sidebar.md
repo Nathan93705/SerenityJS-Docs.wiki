@@ -1,5 +1,5 @@
 
-* ### [Home](https://github.com/Nathan93705/SerenityJS-Docs/wiki)
+## [Home](https://github.com/Nathan93705/SerenityJS-Docs/wiki)
 
 
 
