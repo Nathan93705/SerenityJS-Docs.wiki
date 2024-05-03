@@ -1,3 +1,14 @@
+## Registering A Slash Command
+```ts
+for (const world of serenity.worlds.getAll()) {
+	world.commands.register("tps", "Gets the server TPS", () => {
+		return {
+			message: `Server TPS: ${serenity.tps}`
+		}
+	})
+}
+```
+
 ## Broadcasting message (with `TextPacket`)
 ```ts
 import { ChatTypes, Text } from '@serenityjs/bedrock-protocol';
