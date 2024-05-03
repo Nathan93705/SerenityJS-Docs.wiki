@@ -1,3 +1,20 @@
+## Canceling Events
+Some events are cancelable.
+
+If you return `false` on the event, It will be canceled.
+```ts
+import { Packet } from '@serenityjs/bedrock-protocol';
+
+serenity.network.on(Packet.Text, () => {
+	return false //Returning False Cancels The Packet
+})
+serenity.network.on(Packet.CommandRequest, () => {
+	return false
+})
+```
+
+---
+
 ## Registering A Slash Command
 ```ts
 for (const world of serenity.worlds.getAll()) {
