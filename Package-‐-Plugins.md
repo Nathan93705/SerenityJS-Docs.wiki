@@ -1,7 +1,7 @@
 ## Classes
 
-* BasePlugin
-* Plugins
+* [BasePlugin](https://github.com/Nathan93705/SerenityJS-Docs/wiki/Package-‐-Plugins#class---baseplugin)
+* [BasePlugin](https://github.com/Nathan93705/SerenityJS-Docs/wiki/Package-‐-Plugins#class---plugins)
 
 ---
 
