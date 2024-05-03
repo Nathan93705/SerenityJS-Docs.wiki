@@ -1,14 +1,14 @@
 
-## [Home](https://github.com/Nathan93705/SerenityJS-Docs/wiki)
+# [Home](https://github.com/Nathan93705/SerenityJS-Docs/wiki)
 
 
 
-### Information
+## Information
 
-* [Packages](https://github.com/Nathan93705/SerenityJS-Docs/wiki/Packages)
+* ### [Packages](https://github.com/Nathan93705/SerenityJS-Docs/wiki/Packages)
 
 
 
-### Misc
+## Misc
 
 * ### [Examples](https://github.com/Nathan93705/SerenityJS-Docs/wiki/Examples)
