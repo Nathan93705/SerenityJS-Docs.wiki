@@ -7,7 +7,7 @@ Modified - `05/02/2024`
 * `server-ui`
 * `raknet`
 * `protocol`
-* `plugins`
+* [`plugins`](https://github.com/Nathan93705/SerenityJS-Docs/wiki/Package-‐-Plugins)
 * `network`
 * `nbt`
 * `logger`
