@@ -10,6 +10,25 @@ for (const world of serenity.worlds.getAll()) {
 ```
 
 --- 
+## Custom MOTD
+Changing The MOTD
+```ts
+serenity.server.motd = "Funny New Thing" 
+```
+Dynamic MOTD
+```ts
+let i = 0;
+const motd = ["Hello", "world", "bye"];
+
+const dynamicMotd = setInterval(() => {
+	serenity.server.motd = motd[i];
+	i++;
+	if (i >= motd.length) i = 0;
+}, 1000);
+serenity.on("Shutdown", clearInterval(dynamicMotd));
+```
+
+---
 
 ## Broadcasting message (with `TextPacket`)
 ```ts
