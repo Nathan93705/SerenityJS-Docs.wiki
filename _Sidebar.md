@@ -6,6 +6,7 @@
 ## Information
 
 * ### [Packages](https://github.com/Nathan93705/SerenityJS-Docs/wiki/Packages)
+* ### [Plugins](https://github.com/Nathan93705/SerenityJS-Docs/wiki/Plugins)
 
 
 
