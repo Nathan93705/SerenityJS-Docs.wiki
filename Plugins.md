@@ -46,8 +46,7 @@ Plugins allows modification to the Serenity software while providing a full api 
 5. Make An `index.ts` file within the `src` folder
 6. Put The Following in the `index.ts`
 ```ts
-import type { Logger, PlayerSpawned, Serenity } from '@serenityjs/serenity';
-import { BasePlugin } from '@serenityjs/serenity';
+import { BasePlugin } from "@serenityjs/plugins";
 
 //    Replace this   V V V V V V   With Your Own Plugin Name
 export default class SamplePlugin extends BasePlugin {
