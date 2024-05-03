@@ -3,7 +3,7 @@ Modified - `05/02/2024`
 
 ***
 
-* `world`
+* [`world`](https://github.com/Nathan93705/SerenityJS-Docs/wiki/Package-‐-World)
 * `server-ui`
 * `raknet`
 * `protocol`
