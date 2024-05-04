@@ -35,7 +35,7 @@ IDE Software
 ***
 
 * Install with the terminal and GIT (Recommended)
-```sh
+```bat
 git clone https://github.com/SerenityJS/serenity.git # clone the project
 cd serenity # Enter to the serenity directory
 yarn install # Installs Yarn
