@@ -18,3 +18,14 @@ Modified - `05/02/2024`
 * `data` - [`NPM`](https://www.npmjs.com/package/@serenityjs/data)
 * `command` - [`NPM`](https://www.npmjs.com/package/@serenityjs/command)
 * `block` - [`NPM`](https://www.npmjs.com/package/@serenityjs/block)
+
+
+<br/>
+<p align="center">
+  <p >
+    <p align="center">@serenityjs/launcher</p>
+    <a href="https://www.npmjs.com/package/@serenityjs/launcher" align="center">
+      <img alt="License" src="https://img.shields.io/npm/v/@serenityjs/launcher?style=for-the-badge&label=NPM&logo=npm&logoColor=white">
+    <a/>
+  </p>
+</p>
